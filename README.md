@@ -1,6 +1,6 @@
 # Trucking Manager
 
-Small trucking business game with a Java 25/Spring Boot 4.1 backend and Angular 22 frontend.
+Small trucking business game with a Java 25/Spring Boot 4.2 backend and Angular 22 frontend.
 
 ## Backend
 
